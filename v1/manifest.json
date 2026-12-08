@@ -31,14 +31,14 @@
       "videoCount": 60
     },
     {
-      "bytes": 72971,
+      "bytes": 73301,
       "channelCount": 4,
       "country": null,
       "expiresAt": "2026-12-31T08:59:28Z",
       "language": "ar",
-      "path": "catalog/ar.c2b7ef3b.json",
-      "sha256": "c2b7ef3b6cdafeda90ae13749057bd20584e7aee63a86e7b554e10a7167ab8ff",
-      "videoCount": 208
+      "path": "catalog/ar.aa8ec084.json",
+      "sha256": "aa8ec0845922136045c858a997bee462646463e95889225e50109731e31b75ff",
+      "videoCount": 209
     },
     {
       "bytes": 127646,
@@ -176,18 +176,18 @@
       "country": "CH",
       "expiresAt": "2026-12-31T08:59:28Z",
       "language": "de",
-      "path": "catalog/de-CH.34a828d3.json",
-      "sha256": "34a828d37f5e6ea7912565da084f1344e0582960991c269a76c7774bc41b2445",
+      "path": "catalog/de-CH.e332e649.json",
+      "sha256": "e332e6492bcad57e4884d866f602f8cfdbd80bf4b427c3ccdc9a71b0ae28a90d",
       "videoCount": 79
     },
     {
-      "bytes": 191447,
+      "bytes": 191431,
       "channelCount": 11,
       "country": "DE",
       "expiresAt": "2026-12-31T08:59:28Z",
       "language": "de",
-      "path": "catalog/de-DE.a64daba7.json",
-      "sha256": "a64daba75b1e705ae36d0ec04771121e475db3ddcf7e90f96a2ce21ab3ae2180",
+      "path": "catalog/de-DE.0c9e5716.json",
+      "sha256": "0c9e5716729744f4d05ef4837c406f147eaa095933a601f88babb174b9d583c0",
       "videoCount": 617
     },
     {
@@ -226,8 +226,8 @@
       "country": "AU",
       "expiresAt": "2026-12-31T08:59:28Z",
       "language": "en",
-      "path": "catalog/en-AU.078a3ef0.json",
-      "sha256": "078a3ef0f58dc89ce97e39e9a9b441a281b4f64e69b1823af1fffecca78e0ef1",
+      "path": "catalog/en-AU.eaac51e5.json",
+      "sha256": "eaac51e51ec4dc23c718c652504636108bf40bca9dc972a56a89eb7767ba217f",
       "videoCount": 358
     },
     {
@@ -281,14 +281,14 @@
       "videoCount": 107
     },
     {
-      "bytes": 861764,
+      "bytes": 862155,
       "channelCount": 52,
       "country": "US",
       "expiresAt": "2026-12-31T08:59:28Z",
       "language": "en",
-      "path": "catalog/en-US.15bd64a1.json",
-      "sha256": "15bd64a1e721b6ac040608dec919e5082f3fbe09ad51c431c4f4e43810af3e42",
-      "videoCount": 2716
+      "path": "catalog/en-US.40a2e6bd.json",
+      "sha256": "40a2e6bd3c1f5782d7023df56ee381460867940bc59ef5696b5e3b4c25ee5129",
+      "videoCount": 2717
     },
     {
       "bytes": 17900,
@@ -306,19 +306,19 @@
       "country": null,
       "expiresAt": "2026-12-31T08:59:28Z",
       "language": "es",
-      "path": "catalog/es.d5bcccf5.json",
-      "sha256": "d5bcccf55f51c6fe472edce8436ae5d626b31b9f52739b3e99c1b7c1d2383f70",
+      "path": "catalog/es.1ddcf84b.json",
+      "sha256": "1ddcf84b8eb3f75129f4038f66536e82e3d2517cd247880bb684fb3c33b40b31",
       "videoCount": 296
     },
     {
-      "bytes": 160116,
+      "bytes": 160439,
       "channelCount": 11,
       "country": "AR",
       "expiresAt": "2026-12-31T08:59:28Z",
       "language": "es",
-      "path": "catalog/es-AR.457b007e.json",
-      "sha256": "457b007edcecd7ebde979434ff506767e5ea5ad3637c3243a0018ee2b9abbf13",
-      "videoCount": 502
+      "path": "catalog/es-AR.ef4a745d.json",
+      "sha256": "ef4a745d80c2c5b84610be52397bb37c12b99598927c3c115046ecbe102a39de",
+      "videoCount": 503
     },
     {
       "bytes": 7728,
@@ -336,8 +336,8 @@
       "country": "CO",
       "expiresAt": "2026-12-31T08:59:28Z",
       "language": "es",
-      "path": "catalog/es-CO.c9f60f05.json",
-      "sha256": "c9f60f052474cebc93ec94c4aa1bc6e85d9a0289f34c8a603a667f88e1ba2ef2",
+      "path": "catalog/es-CO.4fb16d66.json",
+      "sha256": "4fb16d66cadde352a2d3c6aee0fac50c85f1816c9f1e9da350f0b285d0d953aa",
       "videoCount": 257
     },
     {
@@ -346,8 +346,8 @@
       "country": "ES",
       "expiresAt": "2026-12-31T08:59:28Z",
       "language": "es",
-      "path": "catalog/es-ES.17bf1801.json",
-      "sha256": "17bf1801100de49d206874d1c185ea7fbcc504475ea0d2cd8465dc27e34528d9",
+      "path": "catalog/es-ES.36004552.json",
+      "sha256": "360045526e8ac41685ee66e3f47dcaac33dd103b8090294bab82619b3cf05054",
       "videoCount": 360
     },
     {
@@ -426,8 +426,8 @@
       "country": "FI",
       "expiresAt": "2026-12-31T08:59:28Z",
       "language": "fi",
-      "path": "catalog/fi-FI.ffd08f9a.json",
-      "sha256": "ffd08f9aaa82a612fcd5cf8c1dabb01cd905460d7ef3d3a002a1a5a861f87a9d",
+      "path": "catalog/fi-FI.140d19e0.json",
+      "sha256": "140d19e05d58336150ee64fab3095ee6aeb7d666bd80c82d188987eaddeb66b7",
       "videoCount": 345
     },
     {
@@ -481,14 +481,14 @@
       "videoCount": 109
     },
     {
-      "bytes": 183978,
+      "bytes": 184253,
       "channelCount": 11,
       "country": "FR",
       "expiresAt": "2026-12-31T08:59:28Z",
       "language": "fr",
-      "path": "catalog/fr-FR.ab4d221f.json",
-      "sha256": "ab4d221fd77216372466f18740cc44668fbd6ca9f333b665f8dfb26f56fbbb32",
-      "videoCount": 563
+      "path": "catalog/fr-FR.25d8091d.json",
+      "sha256": "25d8091d0f1843c485c2632c9764916e29f1387fd3df65b5f75e1f8d28e5fa14",
+      "videoCount": 564
     },
     {
       "bytes": 80282,
@@ -496,8 +496,8 @@
       "country": "SN",
       "expiresAt": "2026-12-31T08:59:28Z",
       "language": "fr",
-      "path": "catalog/fr-SN.5a7276f9.json",
-      "sha256": "5a7276f92288f56eb480d206a20754a6023709c14343a02559c0a4e59e0b278d",
+      "path": "catalog/fr-SN.2fd4092c.json",
+      "sha256": "2fd4092c4770cb3e68059796ec0237811b68049cd3d42194a4f7ed928844906f",
       "videoCount": 250
     },
     {
@@ -561,13 +561,13 @@
       "videoCount": 60
     },
     {
-      "bytes": 202294,
+      "bytes": 202293,
       "channelCount": 12,
       "country": "ID",
       "expiresAt": "2026-12-31T08:59:28Z",
       "language": "id",
-      "path": "catalog/id-ID.3b99ed6e.json",
-      "sha256": "3b99ed6e91d78aef26c21ce632fa87ca5c5f1da7410530e92e6d55a3a0e638c9",
+      "path": "catalog/id-ID.66d4822a.json",
+      "sha256": "66d4822afb048c1aa1c55faa2ebd86dfb6bc910fc74b6034ac14e97108789e47",
       "videoCount": 610
     },
     {
@@ -586,18 +586,18 @@
       "country": "JP",
       "expiresAt": "2026-12-31T08:59:28Z",
       "language": "ja",
-      "path": "catalog/ja-JP.bcda5837.json",
-      "sha256": "bcda583760125903c8b83a3d1cad83b23f70ace074944b18b8a038ee7e34c001",
+      "path": "catalog/ja-JP.cf0ffbf4.json",
+      "sha256": "cf0ffbf43f7643bc23a223a5da832275d5fee23517a26a327d6cc6f6b20bb58d",
       "videoCount": 533
     },
     {
-      "bytes": 47340,
+      "bytes": 47341,
       "channelCount": 4,
       "country": "KZ",
       "expiresAt": "2026-12-31T08:59:28Z",
       "language": "kk",
-      "path": "catalog/kk-KZ.52ac1aa0.json",
-      "sha256": "52ac1aa03687aa5e5df1ad07eefbabe6b8c4fdf1ef5349215ddeb5c32adab496",
+      "path": "catalog/kk-KZ.4387488c.json",
+      "sha256": "4387488c53d6883e96453ee851c91de23f5c0b3146149777036d9d4808928709",
       "videoCount": 143
     },
     {
@@ -621,14 +621,14 @@
       "videoCount": 99
     },
     {
-      "bytes": 160111,
+      "bytes": 160430,
       "channelCount": 9,
       "country": "KR",
       "expiresAt": "2026-12-31T08:59:28Z",
       "language": "ko",
-      "path": "catalog/ko-KR.ee7c197d.json",
-      "sha256": "ee7c197d2773614467b9765399acf9e80ba57024d54e15ffa80ea14f030b7fa4",
-      "videoCount": 458
+      "path": "catalog/ko-KR.3211b90b.json",
+      "sha256": "3211b90b1a186082ae5ac6622f1bcea7ffc420be88506b4d0bac0a890319313e",
+      "videoCount": 459
     },
     {
       "bytes": 6143,
@@ -666,8 +666,8 @@
       "country": "MK",
       "expiresAt": "2026-12-31T08:59:28Z",
       "language": "mk",
-      "path": "catalog/mk-MK.8e32bcb9.json",
-      "sha256": "8e32bcb98c31a1c524d3ba1e6e1a99d19cca536b380195339cf55531bbf5e8e4",
+      "path": "catalog/mk-MK.aba2f8b7.json",
+      "sha256": "aba2f8b7957047450dae0966bfb09df1f690d90192b2d275f92f27f8906e1c19",
       "videoCount": 24
     },
     {
@@ -766,19 +766,19 @@
       "country": "NL",
       "expiresAt": "2026-12-31T08:59:28Z",
       "language": "nl",
-      "path": "catalog/nl-NL.ed996b43.json",
-      "sha256": "ed996b436c3d5f55d5f4f5653acd82dd0ef80c0ca35dbb6fcaef075490dbc5ad",
+      "path": "catalog/nl-NL.98029038.json",
+      "sha256": "980290387f36bebb4533516d941435f207c6a65adcf2155b6809d18518f82fa7",
       "videoCount": 763
     },
     {
-      "bytes": 236867,
+      "bytes": 237145,
       "channelCount": 14,
       "country": "PL",
       "expiresAt": "2026-12-31T08:59:28Z",
       "language": "pl",
-      "path": "catalog/pl-PL.d5a64934.json",
-      "sha256": "d5a64934225a76743d2962838e599b8b256bfe4ce2f42d15951623953b6dfe3a",
-      "videoCount": 754
+      "path": "catalog/pl-PL.d8514cc3.json",
+      "sha256": "d8514cc3b2c8fa041f17bcdbc749338b34fcfac032b52f9a4aea68da83a28f28",
+      "videoCount": 755
     },
     {
       "bytes": 40050,
@@ -801,13 +801,13 @@
       "videoCount": 117
     },
     {
-      "bytes": 341000,
+      "bytes": 341004,
       "channelCount": 20,
       "country": "BR",
       "expiresAt": "2026-12-31T08:59:28Z",
       "language": "pt",
-      "path": "catalog/pt-BR.b64d98cb.json",
-      "sha256": "b64d98cbc309eda9400dd7efc60e21c6efb6f917010c19855126591c2c64c6fe",
+      "path": "catalog/pt-BR.adf0e87a.json",
+      "sha256": "adf0e87a0c16106081fb472209d6e45f950a52b38666515ef82ef5c0b0527334",
       "videoCount": 1049
     },
     {
@@ -841,13 +841,13 @@
       "videoCount": 180
     },
     {
-      "bytes": 138557,
+      "bytes": 138555,
       "channelCount": 8,
       "country": "RO",
       "expiresAt": "2026-12-31T08:59:28Z",
       "language": "ro",
-      "path": "catalog/ro-RO.17788ff5.json",
-      "sha256": "17788ff59e4fefd9ab7acd6fe7cd84a2443012785570ac31b1e6a4dc2efc54d6",
+      "path": "catalog/ro-RO.a1e03796.json",
+      "sha256": "a1e037963f635fcfb3c63f8c38a8d27cc0e29aca9afb36ea244e3f09588146e5",
       "videoCount": 443
     },
     {
@@ -926,8 +926,8 @@
       "country": "RS",
       "expiresAt": "2026-12-31T08:59:28Z",
       "language": "sr",
-      "path": "catalog/sr-RS.979d80e8.json",
-      "sha256": "979d80e8a6ff9c8fb6470ddefe7b80709474336cac1d0148f0f8522362ba09a9",
+      "path": "catalog/sr-RS.87633bc2.json",
+      "sha256": "87633bc2d591e68e42406125b3120b94978509a457ac2ec722ae17b078bc7861",
       "videoCount": 375
     },
     {
@@ -951,13 +951,13 @@
       "videoCount": 37
     },
     {
-      "bytes": 36623,
+      "bytes": 36633,
       "channelCount": 2,
       "country": "KE",
       "expiresAt": "2026-12-31T08:59:28Z",
       "language": "sw",
-      "path": "catalog/sw-KE.484a57ef.json",
-      "sha256": "484a57ef5d438081dcf00a720f4144ee7221939b5581b37c088cbe7e6a4f14aa",
+      "path": "catalog/sw-KE.bdb8293d.json",
+      "sha256": "bdb8293df26efc5c9091ecdf4694669b8221142d4d2cdb8ac368f23fd361da50",
       "videoCount": 120
     },
     {
@@ -996,8 +996,8 @@
       "country": "TR",
       "expiresAt": "2026-12-31T08:59:28Z",
       "language": "tr",
-      "path": "catalog/tr-TR.008fa218.json",
-      "sha256": "008fa218b865537aae4efd42dfacd433bae03a8059662b6b1a97d5e20052983b",
+      "path": "catalog/tr-TR.a44a83d2.json",
+      "sha256": "a44a83d28703e555c129bca004bffe6309ef3494cb428727780eaba116c3ea1c",
       "videoCount": 767
     },
     {
@@ -1056,19 +1056,19 @@
       "country": null,
       "expiresAt": "2026-12-31T08:59:28Z",
       "language": "zh",
-      "path": "catalog/zh.4ad3aedf.json",
-      "sha256": "4ad3aedf320dc2dc25f977cda1141f392e3c34e5fca9e0ad11e08105abc357d3",
+      "path": "catalog/zh.8c055bd2.json",
+      "sha256": "8c055bd2fd109adaaac1a7e0794d89506bfff51fbd4a9c0642d7660728972c2a",
       "videoCount": 465
     },
     {
-      "bytes": 40249,
+      "bytes": 40588,
       "channelCount": 2,
       "country": "CN",
       "expiresAt": "2026-12-31T08:59:28Z",
       "language": "zh",
-      "path": "catalog/zh-CN.7e9c20ea.json",
-      "sha256": "7e9c20ea9b2c9381eb1aaab015ea2be68af4bd02de55d99ceffb8ad0f8b3be89",
-      "videoCount": 107
+      "path": "catalog/zh-CN.fb729192.json",
+      "sha256": "fb72919232ce132a1d0d72fd5206617f846016ad16a7984b35854097e3aa8476",
+      "videoCount": 108
     },
     {
       "bytes": 171638,
@@ -1091,8 +1091,8 @@
       "videoCount": 14
     }
   ],
-  "contentVersion": "73c1774a034e1215",
-  "generatedAt": "2026-12-07T18:05:52Z",
+  "contentVersion": "a53c89d77ce8ac54",
+  "generatedAt": "2026-12-08T06:00:10Z",
   "minClientSchemaVersion": 1,
   "schemaVersion": 1
 }
